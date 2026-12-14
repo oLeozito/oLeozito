@@ -1,12 +1,14 @@
 <div align="center">
   <h1>Olá, me chamo Leonardo Oliveira! 👋</h1>
-  <h3>Estudante de Engenharia de Computação</h3>
+  <h3>Estudante de Engenharia de Computação • Desenvolvedor Backend</h3>
 </div>
 
 ## 👨‍💻 Sobre mim
-- 🎓 Graduando em Engenharia de Computação pela Universidade Estadual de Feira de Santana (**UEFS**).
-- 💡 Metodologia PBL: Formado pela metodologia de aprendizado baseado em problemas, o que me trouxe forte autonomia para pesquisar, me adaptar a novas ferramentas com rapidez e focar na resolução direta de desafios reais.
-- 🌱 Atuando na equipe de desenvolvimento de um projeto de extensão universitária voltado para Inovação Tecnológica.
+- 🎓 Graduando em Engenharia de Computação pela Universidade Estadual de Feira de Santana (UEFS).
+- 💻 Foco atual em desenvolvimento backend, construindo APIs, regras de negócio e arquiteturas escaláveis.
+- 🚀 Gerente de Projetos na EcompJr, atuando na gestão de entregas, organização de escopo e desenvolvimento de sistemas.
+- 🎼 Desenvolvendo o Mimby, plataforma voltada para músicos e gerenciamento de bandas e orquestras.
+- 💡 Formado na metodologia PBL (Problem-Based Learning), com autonomia para pesquisar, aprender rápido e resolver problemas reais.
 
 ## 🛠️ Ferramentas e Tecnologias
 
